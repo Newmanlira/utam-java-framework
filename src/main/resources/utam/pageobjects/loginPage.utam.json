@@ -1,0 +1,31 @@
+{
+  "description": {
+    "text": ["SauceDemo login page"]
+  },
+  "root": true,
+  "selector": {
+    "css": ".login_container"
+  },
+  "elements": [
+    {
+      "name": "usernameInput",
+      "type": "editable",
+      "selector": { "css": "#user-name" },
+      "public": true
+    },
+    {
+      "name": "passwordInput",
+      "type": "editable",
+      "selector": { "css": "#password" },
+      "public": true
+    },
+    {
+      "name": "loginButton",
+      "type": "clickable",
+      "selector": { "css": "#login-button" },
+      "public": true
+    }
+  ]
+}
+
+

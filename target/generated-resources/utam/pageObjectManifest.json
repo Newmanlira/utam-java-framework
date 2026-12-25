@@ -1,0 +1,5 @@
+{
+  "pageObjects" : [
+    "utam.pageobjects\\loginPage.utam.json"
+  ]
+}
