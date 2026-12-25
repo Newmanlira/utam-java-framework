@@ -1,0 +1,7 @@
+target/
+.mvn/
+utam-lint.sarif
+*.log
+.vscode/
+.idea/
+*.iml
